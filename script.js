@@ -1,4 +1,4 @@
-let users = ["Ardit", "Elira"];
+let users = ["Ardit"];
 
 function renderUsers() {
   let list = document.getElementById("userList");
